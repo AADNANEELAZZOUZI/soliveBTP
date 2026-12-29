@@ -1,0 +1,1 @@
+export type { RapportJournalier } from './rapport-journalier.interface';

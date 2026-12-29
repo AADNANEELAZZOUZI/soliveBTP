@@ -1,0 +1,1 @@
+export type { LotTechnique } from './lot-technique.interface';
